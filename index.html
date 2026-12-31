@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eee4d7"><title>For Mazo ♡</title>
+<style>
+:root{--paper:#fffaf3;--brown:#654b3b;--muted:#927966;--gold:#b89a69;--line:#dfd0bd}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at top,#fffaf4,#eee3d6 65%,#e5d7c7);color:var(--brown);font-family:Georgia,serif}
+main{width:min(100%,470px)}.panel{padding:30px 24px;text-align:center;background:#fffaf3f5;border:1px solid var(--line);border-radius:23px;box-shadow:0 18px 55px #4b33201f}
+.eyebrow{margin-bottom:18px;color:var(--gold);font-size:11px;letter-spacing:3px;text-transform:uppercase}.lock{font-size:35px;margin:4px 0 12px}h1{margin:8px 0 12px;font-size:clamp(28px,8vw,38px);font-weight:normal;font-style:italic}
+.intro{max-width:310px;margin:0 auto 22px;color:var(--muted);font-size:15px;line-height:1.75}.rule{height:1px;margin:22px 0;background:var(--line)}.question{margin:24px 0 18px;font-size:16px;line-height:1.8}
+input{width:100%;padding:15px;border:1px solid var(--line);border-radius:12px;background:#fffdf9;color:var(--brown);text-align:center;font-size:19px;letter-spacing:2px;outline:none}
+button{width:100%;margin-top:13px;padding:14px 20px;border:0;border-radius:12px;background:var(--brown);color:#fffaf3;font-size:15px;cursor:pointer}.feedback{min-height:50px;margin:14px 0 0;color:#896a4f;font:14px/1.7 Arial,sans-serif}
+.hidden{display:none!important}.letter{overflow-wrap:anywhere;color:#594333;text-align:left;white-space:pre-wrap;font:15px/2.05 Arial,sans-serif}.letter-title{margin:0 0 22px;font-size:29px;font-style:italic;font-weight:normal}.seal{font-size:30px}.small{margin-top:16px;color:var(--muted);font-size:12px}
+video{display:block;width:100%;max-height:65vh;margin-top:12px;border-radius:15px;background:#1c1713}.video-error{font:13px/1.6 Arial,sans-serif;color:#896a4f;margin-top:12px}
+</style></head><body><main>
+<section class="panel" id="gate"><div class="eyebrow">a little secret</div><div class="lock">♡</div><h1>For Mazo,</h1><p class="intro">فمّا حاجة صغيرة تستنّى فيك… أما يلزمك تلقى الكود الأول.</p><div class="rule"></div>
+<p class="question">Chneya akther 7aja 5aletna nkounou m3a b3adhna tw?</p>
+<form id="unlockForm"><input id="code" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب الكود هنا" aria-label="الكود"><button type="submit">حلّ الرسالة</button></form>
+<div class="feedback" id="feedback" aria-live="polite"></div><div class="small">من May إلى Mazo 🫶🏻</div></section>
+<section class="panel hidden" id="letterPanel"><div class="eyebrow">you found it</div><div class="seal">✉</div><h2 class="letter-title">Mazo my little super héro 🫶🏻</h2><div class="rule"></div>
+<div class="letter">Netmana ken jit nal9a kelmet t3aber chnya n7ess ama bitari9a me mache3ri kebret akther meli t5ayelet akber mn koll chy wakber 7ata mel klem lkol manetsawerch eli fama klem ynajm yousef ena ch7asa  nhb nechrkek e7sesi n7bk ta3ref just how much you mean to me ama lkalimet 5anouni  donc fiblaset man7awel  nfasrelk haja matetousefch bel klem  i just want you to see this video and hear this song
+
+And even then  it doesn't come close  not even  10% meli 7asetou mana3refch idha hedha bch y5alik tefhem ena chnya 7asa but this is my little way of letting you feel something ican longer explain
+
+Koll 3am wenti b5ir papati wrabi y5alik lya 🫶🏻</div><div class="rule"></div>
+<button id="showVideo" type="button">اسمع توّا ❤️</button><div id="videoArea" class="hidden"><video id="giftVideo" controls playsinline preload="metadata"><source src="./video_compressed.mp4" type="video/mp4">المتصفح متاعك ما يدعمش تشغيل الفيديو.</video><div id="videoError" class="video-error" hidden>الفيديو ما تحمّلش. تأكدي إن اسمه video_compressed.mp4 وموجود جنب index.html في نفس الـ Repository.</div><p class="small">🫶🏻</p></div></section>
+</main><script>
+const form=document.getElementById("unlockForm"),input=document.getElementById("code"),feedback=document.getElementById("feedback"),gate=document.getElementById("gate"),letterPanel=document.getElementById("letterPanel");
+form.addEventListener("submit",e=>{e.preventDefault();const v=input.value.trim().toLowerCase().replace(/\s+/g,"");if(v==="ro5es"){gate.classList.add("hidden");letterPanel.classList.remove("hidden");window.scrollTo({top:0,behavior:"smooth"});}else if(["ro5s","rokhes","rokhs","r5s"].includes(v)){feedback.textContent="إذا عرفت الكلمة، just ما عرفتش كيفاش تكتبها، just قولي وأنا نعاونك.";}else{feedback.textContent="إذا ما طلّعتهاش وحدك، مش باش نقلك عليها 😂";}});
+document.getElementById("showVideo").addEventListener("click",function(){const area=document.getElementById("videoArea"),video=document.getElementById("giftVideo");area.classList.remove("hidden");this.classList.add("hidden");video.load();video.play().catch(()=>{});});
+document.getElementById("giftVideo").addEventListener("error",()=>{document.getElementById("videoError").hidden=false;});
+</script></body></html>
